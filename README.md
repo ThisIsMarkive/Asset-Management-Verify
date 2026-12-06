@@ -130,7 +130,7 @@ print(f"CAGR {m['net_cagr']:.2%} | 샤프 {m['net_sharpe']:.2f} | MDD {m['net_md
 
 전체 정의와 대조 기록은 [`docs/`](docs/) 참고.
 
-## 한계
+## 미비점
 - 하나의 시장 경로만 분석. 표본은 2026년 6월부터 이어진 하락이 회복되기 전에 끝나며, 종료일을 앞당긴 결과는 [`docs/metrics_notes.md`](docs/metrics_notes.md) 참고.
 - 지금 존재하는 ETF 5개를 사후에 선택.
 - 샤프는 무위험수익률 0으로 계산했으며, 세금과 운용·자문보수는 반영하지 않음.
